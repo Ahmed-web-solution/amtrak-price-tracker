@@ -1,11 +1,11 @@
 {
-    "last_updated": "2026-12-05 23:40:55 UTC",
+    "last_updated": "2026-12-06 05:05:40 UTC",
     "routes": [
         {
             "from": "NYP",
             "to": "LAX",
             "route_name": "New York to Los Angeles",
-            "travel_date": "Tuesday, December 15, 2026",
+            "travel_date": "Wednesday, December 16, 2026",
             "lowest_fare": "Sold Out",
             "fares_breakdown": {
                 "coach": "Sold Out / N/A",
@@ -19,7 +19,7 @@
             "from": "CHI",
             "to": "SEA",
             "route_name": "Chicago to Seattle",
-            "travel_date": "Tuesday, December 15, 2026",
+            "travel_date": "Wednesday, December 16, 2026",
             "lowest_fare": "Sold Out",
             "fares_breakdown": {
                 "coach": "Sold Out / N/A",
