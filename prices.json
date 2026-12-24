@@ -1,11 +1,11 @@
 {
-    "last_updated": "2026-12-23 21:46:17 UTC",
+    "last_updated": "2026-12-24 02:08:06 UTC",
     "routes": [
         {
             "from": "NYP",
             "to": "LAX",
             "route_name": "New York to Los Angeles",
-            "travel_date": "Saturday, January 2, 2027",
+            "travel_date": "Sunday, January 3, 2027",
             "lowest_fare": "Sold Out",
             "fares_breakdown": {
                 "coach": "Sold Out / N/A",
@@ -19,7 +19,7 @@
             "from": "CHI",
             "to": "SEA",
             "route_name": "Chicago to Seattle",
-            "travel_date": "Saturday, January 2, 2027",
+            "travel_date": "Sunday, January 3, 2027",
             "lowest_fare": "Sold Out",
             "fares_breakdown": {
                 "coach": "Sold Out / N/A",
